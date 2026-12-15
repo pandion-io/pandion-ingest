@@ -6,3 +6,7 @@ license = "MIT OR Apache-2.0"
 description = "HTTP/1 transport, routing, auth hooks, and bounded body handling for pandion ingest"
 
 [dependencies]
+pandion-runtime = { version = "0.1.0", path = "../pandion-runtime" }
+
+[dev-dependencies]
+tokio = { version = "1.53", default-features = false, features = ["io-util", "macros"] }
