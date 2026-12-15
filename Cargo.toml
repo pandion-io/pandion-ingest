@@ -6,7 +6,18 @@ license = "MIT OR Apache-2.0"
 description = "HTTP/1 transport, routing, auth hooks, and bounded body handling for pandion ingest"
 
 [dependencies]
+pandion-core = { version = "0.1.0", path = "../pandion-core" }
 pandion-runtime = { version = "0.1.0", path = "../pandion-runtime" }
+pandion-parse-otlp = { version = "0.1.0", path = "../pandion-parse-otlp" }
+pandion-parse-datadog = { version = "0.1.0", path = "../pandion-parse-datadog" }
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+http-body-util = "0.1"
+http = "1"
+bytes = "1"
+flate2 = "1"
+zstd = "0.14"
+tokio = { version = "1.53", default-features = false, features = ["io-util", "time", "sync"] }
 
 [dev-dependencies]
 tokio = { version = "1.53", default-features = false, features = ["io-util", "macros"] }
