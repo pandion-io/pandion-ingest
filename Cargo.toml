@@ -1,0 +1,8 @@
+[package]
+name = "pandion-ingest"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "HTTP/1 transport, routing, auth hooks, and bounded body handling for pandion ingest"
+
+[dependencies]
